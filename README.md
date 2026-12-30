@@ -6,7 +6,7 @@ Live vehicle status, trips, charging costs, battery insights and a customisable 
 
 <p align="center">
   <a href="https://testflight.apple.com/join/pc7ywfgu"><strong>Join the free TestFlight beta</strong></a>
-  · <a href="https://drakonis96.github.io/tesstats/">Website</a>
+  · <a href="https://jorgepb96.github.io/tesstats/">Website</a>
   · <a href="https://github.com/Drakonis96/tesstats-support/issues/new/choose">Get support</a>
 </p>
 
